@@ -66,4 +66,3 @@ jobs:
       - name: Destruction Complete
         run: |
           echo "✅ Environment ${{ github.event.inputs.environment }} has been destroyed!"
-Step 4: Commit and Push All Changes
