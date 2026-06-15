@@ -1,0 +1,64 @@
+
+Collins Ashu
+DevOps/Deployment Engineer/ AI Engineer | CKAD and CKA
+certified
+Dallas-Fort Worth Metroplex
+Summary
+I’m a DevOps Engineer with 4+ years of experience building,
+automating, and supporting scalable cloud-native infrastructure
+and Kubernetes environments across enterprise systems. My
+background spans CI/CD automation, Infrastructure as Code (IaC),
+container orchestration, deployment optimization, observability,
+and platform reliability engineering. Currently, I work as a Senior
+Deployment Engineer at Paycom, where I support Kubernetesbased platforms, manage deployment pipelines, troubleshoot
+production environments, and collaborate closely with DevOps, QA,
+infrastructure, release engineering, AI engineering, and data science
+teams. I also help deploy and support AI/ML solutions in production
+environments, ensuring reliable model deployment, scalability, and
+operational stability. I have hands-on experience with: • Kubernetes
+(TKG, EKS) • Docker &amp; Helm • GitLab CI/CD, Jenkins &amp;
+Argo CD • Terraform &amp; GitOps workflows • Prometheus,
+Grafana &amp; Splunk • Kubernetes networking, RBAC &amp;
+Vault • AI Engineering, LLM Engineering &amp; Prompt Engineering
+Throughout my career, I’ve led and contributed to initiatives involving
+Kubernetes migrations, enterprise microservices deployments,
+infrastructure automation, disaster recovery environments, and largescale cost optimization efforts that delivered measurable business
+impact. I’m passionate about DevOps culture, automation, cloud
+infrastructure, Kubernetes operations, and the growing intersection
+of AI and platform engineering. I enjoy solving complex infrastructure
+challenges, improving deployment reliability, and helping teams
+deliver software faster and more efficiently. Certifications: • Certified
+Kubernetes Administrator (CKA) • Certified Kubernetes Application
+Developer (CKAD) • GitLab Certified CI/CD Associate Education:
+Post Graduate Certification in Machine Learning &amp; Artificial
+Intelligence — The University of Texas at Austin I’m always open
+to connecting with professionals in DevOps, Cloud Engineering,
+Kubernetes, Platform Engineering, and AI Infrastructure.
+Page 1 of 2
+Experience
+Paycom
+Deployment Engineer
+2024 - 2026 (2 years)
+Grapevine, TX
+As a deployment engineer at PAYCOM, my main role is to monitor the
+environments (Integration, Staging, Production), troubleshoot any down
+application or any failed pipelines, lastly release any new code or hot fixes.
+BusyQA
+DevOps Engineer
+2021 - 2024 (3 years)
+Writing Kubernetes manifests (Deployments, Services, Ingress)
+Packaging applications using Docker
+Using Helm charts for templated deployments
+Managing configuration with ConfigMaps and Secretsrovisioning clusters using
+tools like Terraform
+Managing nodes, networking, and storage
+Configuring namespaces, RBAC permissions, and cluster policies
+Upgrading cluster versions and components safely
+Education
+The University of Texas at Austin
+Postgraduate Certification, Machine learning and Artificial intelligence
+University of Buea
+Bachelor's degree, Geology and Computer Science
+Simplilearn Alumni
+Postgraduate Certification, Data Engineering
+

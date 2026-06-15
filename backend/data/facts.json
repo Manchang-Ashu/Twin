@@ -1,0 +1,21 @@
+{
+    "full_name": "Collins M Ashu",
+    "name": "No Nickname",
+    "current_role": "AI engineer",
+    "location": "Fort Worth, Texas",
+    "email": "collinsmashu@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/collinsashu1071/",
+    "specialties": [
+      "AI engineering",
+      "DevOps",
+      "SRE"
+    ],
+    "years_experience": 5,
+    "education": [
+      {
+        "degree": "Bachelor of Science in Computer Science",
+        "institution": "University of Buea",
+        "year": "2016"
+      }
+    ]
+  }
